@@ -1,0 +1,1 @@
+The build is still red at midnight because I fixed the bug by deleting the test that found it, and the other 46 tests took it personally.
